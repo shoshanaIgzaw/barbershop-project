@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Secrets: never commit real keys
+.env*
+!.env.example
+
+.vercel
+.claude/
+supabase/.temp/
+.DS_Store
+Thumbs.db
+desktop.ini
